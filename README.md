@@ -64,6 +64,7 @@ Mobile applications for on-the-go tarot readings.
 - [Labyrinthos Tarot App](https://apps.apple.com/app/labyrinthos-tarot-reading/id1155180220) - 50+ spreads, multiple deck options, tarot journal, AI readings, and comprehensive learning features. Ad-free experience with customizable settings. Available on iOS and Android.
 - [Golden Thread Tarot App](https://goldenthreadtarot.com) - Minimalist design with daily draws, reading logs, and pattern tracking. Great for building a daily tarot practice.
 - [Biddy Tarot Community App](https://biddytarot.com) - Weekly group readings, monthly energy updates, and community connection. Free tier available.
+- [Yes or No Oracle Cards (iOS)](https://apps.apple.com/us/app/yes-or-no-oracle-cards/id6758325551) - Quick single-card yes-or-no oracle and tarot draw app for iPhone with plain-language card interpretations.
 
 ## Astrology Sites With Tarot
 
