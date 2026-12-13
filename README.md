@@ -45,6 +45,7 @@ Resources for learning to read tarot cards and understanding card meanings.
 - [Biddy Tarot](https://biddytarot.com) - Premier tarot education resource founded by Brigit Esselmont. Offers comprehensive courses, free webinars, community app, and the Biddy Tarot Podcast. Great for both beginners and advanced readers.
 - [Golden Thread Tarot](https://goldenthreadtarot.com) - Modern minimalist approach to tarot education with beautiful app and physical deck. Focus on self-knowledge rather than fortune-telling.
 - [Learn Tarot](https://learntarot.com) - Free comprehensive course covering all 78 cards with detailed symbolism explanations.
+- [BESTAROT](https://www.bestarot.com) - Free online tarot and Lenormand readings in 7 languages. Includes a 78-card encyclopedia with upright and reversed keywords plus the original 1911 Waite source text, Lenormand card-combination lookups, and interactive spread tools.
 
 ## Live Psychic Tarot Reading Services
 
@@ -63,6 +64,8 @@ Platforms connecting you with professional tarot readers for personalized sessio
 Mobile applications for on-the-go tarot readings.
 
 - [Labyrinthos Tarot App](https://apps.apple.com/app/labyrinthos-tarot-reading/id1155180220) - 50+ spreads, multiple deck options, tarot journal, AI readings, and comprehensive learning features. Ad-free experience with customizable settings. Available on iOS and Android.
+
+- 
 - [Golden Thread Tarot App](https://goldenthreadtarot.com) - Minimalist design with daily draws, reading logs, and pattern tracking. Great for building a daily tarot practice.
 - [Biddy Tarot Community App](https://biddytarot.com) - Weekly group readings, monthly energy updates, and community connection. Free tier available.
 - [Yes or No Oracle Cards (iOS)](https://apps.apple.com/us/app/yes-or-no-oracle-cards/id6758325551) - Quick single-card yes-or-no oracle and tarot draw app for iPhone with plain-language card interpretations.
