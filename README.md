@@ -93,7 +93,7 @@ One of the best things about online tarot is the sheer variety of reading types 
 - [Free Love Tarot Reading](https://tarostarot.com/love-tarot-reading) - AI-powered love tarot focused on romantic questions, current relationship energy, and emotional clarity.
 - [Soulmate Tarot](https://tarostarot.com/soulmate-tarot-reading) - A reading designed to explore soulmate connections and whether someone in your life fits that role.
 - [Twin Flame Reading](https://tarostarot.com/twin-flame-tarot-reading) - Explores the intense dynamics of twin flame relationships, including separation and reunion phases.
-- [Does He Love Me Tarot](https://tarostarot.com/does-he-love-me-tarot) - One of the most-asked tarot questions online, addressed through a focused card spread.
+- [Does He Love Me Tarot](https://tarostarot.com/does-he-love-me-tarot) - One of the most-asked tarot questions online, addressed through a focused card spread
 - [Hidden Feelings Tarot Reading](https://tarostarot.com/hidden-feelings-tarot) - Uncovers what someone may be feeling but not expressing openly in a relationship.
 - [Will I Find Love Tarot](https://tarostarot.com/will-i-find-love-tarot) - A forward-looking spread for anyone wondering when or how love might enter their life.
 - [Relationship Tarot](https://tarostarot.com/relationship-tarot-reading) - Broad relationship spread covering communication, challenges, and the overall health of a partnership.
