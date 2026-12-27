@@ -57,6 +57,8 @@ Platforms connecting you with professional tarot readers for personalized sessio
 - [Psychic Source](https://psychicsource.com) - Wide selection of live chat, phone, and video reading options. Known for experienced readers with decades of practice.
 - [PathForward](https://pathforward.com) - Intimate pool of carefully selected tarot readers. Straightforward selection process and personalized sessions.
 - [Mysticsense](https://mysticsense.com) - Rigorously screened advisors specializing in detailed tarot sessions. Focus on clear guidance for relationships, career, and personal growth.
+- [Esoteric Consultants](https://esotericconsultants.app/) - Spiritual consultation marketplace with vetted tarot and astrology practitioners and a free 78-card tarot meanings library.
+
 
 ## Tarot Reading Apps
 
