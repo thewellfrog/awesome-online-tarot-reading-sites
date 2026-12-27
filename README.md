@@ -66,6 +66,7 @@ Mobile applications for on-the-go tarot readings.
 - [Golden Thread Tarot App](https://goldenthreadtarot.com) - Minimalist design with daily draws, reading logs, and pattern tracking. Great for building a daily tarot practice.
 - [Biddy Tarot Community App](https://biddytarot.com) - Weekly group readings, monthly energy updates, and community connection. Free tier available.
 - [Yes or No Oracle Cards (iOS)](https://apps.apple.com/us/app/yes-or-no-oracle-cards/id6758325551) - Quick single-card yes-or-no oracle and tarot draw app for iPhone with plain-language card interpretations.
+- [AI Tarot: Psychic Chat (Android)](https://play.google.com/store/apps/details?id=com.play3rs.psychicchat) - Written chat with AI tarot, astrology and numerology guides (labelled as AI, not human psychics), plus a daily card and a yes-or-no draw. Free with ads, optional subscription.
 
 ## Astrology Sites With Tarot
 
