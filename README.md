@@ -24,6 +24,7 @@ Sites using artificial intelligence to provide personalized, context-aware tarot
 - [Tarotap](https://tarotap.com) - Modern AI tarot platform with clean interface and instant readings. No signup required, interpretations adapt to your situation.
 - [Mystic AI Tarot](https://mysticaitarot.com) - AI-driven card interpretations that respond to your energy and questions.
 - [Luna Tarot](https://www.lunatarotapp.com) - Free multilingual tarot reading PWA supporting 8 languages. Features daily readings, meditation music, moon calendar, and energy forecast. No signup required, works offline.
+- [DailyFate](https://dahdaw213.github.io/dailyfate-site/2027-intention-tarot-reset.html) - Free bilingual (EN/ZH) no-signup tarot and 2027 New Year 3-card intention reset PWA with 22 Major Arcana watercolor cards, 4 reflection voices, 9:16 shareable cards, and offline browser-local privacy.
 
 ## Interactive Tarot Reading Platforms
 
